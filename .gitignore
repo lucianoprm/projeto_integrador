@@ -1,0 +1,24 @@
+# Ambientes Virtuais
+venv/
+env/
+.env
+
+# Dados Brutos e Bancos de Dados (Evita estourar o limite do GitHub)
+data/
+*.db
+*.sqlite3
+*.csv
+*.xlsx
+
+# Modelos Exportados (Podem ser pesados)
+models/*.pkl
+
+# Python Cache e Arquivos Temporários
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# Configurações de IDE (VSCode, PyCharm, etc)
+.vscode/
+.idea/
